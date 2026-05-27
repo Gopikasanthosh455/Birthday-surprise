@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Happy Birthday, My Love</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="love-gif" aria-hidden="true">
+      <span></span>
+      <span></span>
+      <span></span>
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+
+    <main class="page-shell">
+      <section class="hero" aria-label="Birthday surprise">
+        <div class="floating-note note-one">my favorite smile</div>
+        <div class="floating-note note-two">made with love</div>
+
+        <div class="hero-copy">
+          <p class="eyebrow">Only for you</p>
+          <h1>Happy Birthday, My Favorite Person </h1>
+          <p class="lead">
+            I made this little surprise because you deserve something softer
+            than a message and sweeter than one simple birthday wish.
+          </p>
+          <a class="primary-link" href="#memories">Open your surprise</a>
+        </div>
+
+        <div class="photo-stack" aria-label="Our photos">
+          <figure class="photo-card photo-card-large">
+            <img data-photo-slot="0" alt="Our favorite memory" />
+            <figcaption>Our favorite memory</figcaption>
+          </figure>
+          <figure class="photo-card photo-card-small">
+            <img data-photo-slot="1" alt="Us together" />
+          </figure>
+        </div>
+      </section>
+
+      <section class="message-band" id="memories">
+        <p>Today is your birthday, but my heart still feels like it received the gift.</p>
+        <h2>You are my calm, my laugh, and my safest hello.</h2>
+      </section>
+
+      <section class="video-moment" aria-label="Birthday video">
+        <div class="video-copy">
+          <p class="eyebrow">A little movie</p>
+          <h2>Press play, birthday boy.</h2>
+          <p>
+            I saved this memory here because some moments should be watched
+            again, slowly, with a smile.
+          </p>
+        </div>
+        <video
+          id="birthdayVideo"
+          class="birthday-video"
+          controls
+          playsinline
+          preload="metadata"
+          poster="photos/photo-1.jpeg"
+        >
+          <source src="videos/birthday-video.mp4" type="video/mp4" />
+        </video>
+      </section>
+
+      <section class="memory-grid" aria-label="Memory gallery">
+        <article class="memory-card">
+          <img data-photo-slot="2" alt="A sweet moment together" />
+          <div>
+            <p class="memory-label">01</p>
+            <h3>The smile I keep remembering</h3>
+            <p>You have a way of making even simple moments stay with me.</p>
+          </div>
+        </article>
+
+        <article class="memory-card">
+          <img data-photo-slot="3" alt="A happy day together" />
+          <div>
+            <p class="memory-label">02</p>
+            <h3>My safest place</h3>
+            <p>Being with you feels warm, easy, and beautifully mine.</p>
+          </div>
+        </article>
+
+        <article class="memory-card">
+          <img data-photo-slot="4" alt="Another favorite memory" />
+          <div>
+            <p class="memory-label">03</p>
+            <h3>More birthdays, more us</h3>
+            <p>I hope this year gives you every good thing you deserve.</p>
+          </div>
+        </article>
+      </section>
+
+      <section class="wish">
+        <p class="eyebrow">One more thing</p>
+        <h2>I love you Pothee more than this page can fit.</h2>
+        <p>
+          You are not just my boyfriend, you are my best friend and everything
+          to me. Your support and love make me stronger every day. I know how
+          much you love me, and I want you to know that I love you even more.
+          You are truly God's gift in my life, and I want you to be my best,
+          best, best friend forever. May your birthday be full of laughs, soft
+          moments, and the kind of happiness that stays. I am always cheering
+          for you.
+        </p>
+      </section>
+    </main>
+
+    <aside class="editor-panel" id="editorPanel" aria-label="Private photo editor">
+      <div>
+        <p class="editor-kicker">Private setup</p>
+        <h2>Add your photos and video</h2>
+        <p>
+          This panel only appears when the page URL ends with
+          <strong>?edit=1</strong>. Send him the normal page link.
+        </p>
+      </div>
+      <label class="upload-box">
+        <span>Choose 5 photos</span>
+        <input id="photoInput" type="file" accept="image/*" multiple />
+      </label>
+      <label class="upload-box">
+        <span>Choose video</span>
+        <input id="videoInput" type="file" accept="video/mp4,video/*" />
+      </label>
+      <button class="secondary-button" id="clearPhotos" type="button">
+        Clear preview files
+      </button>
+      <p class="editor-help">
+        For sharing on another phone, place images in the photos folder and the
+        video in the videos folder.
+      </p>
+    </aside>
+
+    <script src="script.js"></script>
+  </body>
+</html>
